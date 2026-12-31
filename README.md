@@ -45,8 +45,9 @@ A response team needs to know where the water is and how much ground it covers, 
 ## Approach
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph past [11 past floods]
+        direction LR
         A[Sen1Floods11<br/>446 labelled radar images] --> B[Tuned threshold<br/>after Lee filter]
         A --> C[U-Net<br/>ResNet-34 encoder]
         A --> D[TerraMind<br/>fine-tuned]
@@ -55,15 +56,14 @@ flowchart LR
         D --> E
     end
     subgraph sindh [Sindh 2022]
+        direction LR
         F[Raw Sentinel-1 scenes<br/>26 May, 30 Aug, 11 Sep] --> G[ESA SNAP:<br/>orbit, noise, calibration,<br/>terrain correction, dB]
         G --> H[Water maps<br/>in tiles, 10 m]
         H --> I[Kuro Siwo<br/>expert outlines]
         H --> J[Copernicus EMS<br/>optical outlines]
         H --> K[TU Wien<br/>flood maps]
     end
-    B -->|settings saved<br/>and hashed| H
-    C --> H
-    D --> H
+    past -->|the three methods, settings saved and hashed| sindh
 ```
 
 Every method sees one radar image and answers one question per pixel: water or not. The threshold is a single number in decibels, applied after a Lee filter that smooths speckle. The U-Net looks at the neighbourhood of each pixel. TerraMind is a transformer pretrained by its authors on several kinds of satellite image, fine-tuned here with the same data, training loop and scoring as the U-Net. No Sindh 2022 image or outline was used for training or tuning. The maths and design choices are in [docs/LEARNING.md](docs/LEARNING.md).
