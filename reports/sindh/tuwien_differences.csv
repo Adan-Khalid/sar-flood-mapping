@@ -1,0 +1,7 @@
+date,pixels,method,reference,iou_difference,lo,hi,share_of_draws_better
+2022-09-11,tuwien_area,vh_tuned_lee,tuwien,-0.105811,-0.122595,-0.09174,0.0
+2022-09-11,tuwien_area,unet_final,tuwien,-0.103023,-0.120739,-0.087069,0.0
+2022-09-11,tuwien_area,terramind_final,tuwien,-0.099883,-0.121247,-0.081196,0.0
+2022-09-11,full,vh_tuned_lee,tuwien,-0.116777,-0.150395,-0.087163,0.0
+2022-09-11,full,unet_final,tuwien,-0.078193,-0.100181,-0.056283,0.0
+2022-09-11,full,terramind_final,tuwien,-0.05404,-0.076671,-0.032086,0.0

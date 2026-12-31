@@ -1,0 +1,57 @@
+{
+  "all_four_layers_present": {
+    "pass": true,
+    "missing": []
+  },
+  "chip_count_is_446": {
+    "pass": true,
+    "found": 446
+  },
+  "eleven_events": {
+    "pass": true,
+    "found": [
+      "Bolivia",
+      "Ghana",
+      "India",
+      "Mekong",
+      "Nigeria",
+      "Pakistan",
+      "Paraguay",
+      "Somalia",
+      "Spain",
+      "Sri-Lanka",
+      "USA"
+    ]
+  },
+  "shape_512x512": {
+    "pass": true,
+    "failing": []
+  },
+  "crs_epsg4326": {
+    "pass": true,
+    "failing": []
+  },
+  "label_values_in_-1_0_1": {
+    "pass": true,
+    "failing": []
+  },
+  "official_splits_cover_each_chip_once": {
+    "pass": true,
+    "listed": 446,
+    "unique": 446
+  },
+  "note_official_test_events_also_in_train": {
+    "events_in_both_train_and_test": [
+      "Ghana",
+      "India",
+      "Mekong",
+      "Nigeria",
+      "Pakistan",
+      "Paraguay",
+      "Somalia",
+      "Spain",
+      "Sri-Lanka",
+      "USA"
+    ]
+  }
+}

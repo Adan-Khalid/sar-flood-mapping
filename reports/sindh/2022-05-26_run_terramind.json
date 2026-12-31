@@ -1,0 +1,9 @@
+{
+ "date": "2022-05-26",
+ "input": "data/interim/sentinel1/2022-05-26_sigma0_db.tif",
+ "tiles_with_study_area": 180,
+ "tiles_total": 272,
+ "minutes": 1114.9,
+ "torch_threads": 6,
+ "device": "cpu"
+}

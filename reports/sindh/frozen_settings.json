@@ -1,0 +1,35 @@
+{
+ "thresholds_db": {
+  "vh": {
+   "db": -23.2,
+   "iou_on_all_labelled_chips": 0.4904
+  },
+  "vh_lee": {
+   "db": -22.5,
+   "iou_on_all_labelled_chips": 0.5365
+  }
+ },
+ "thresholds_tuned_on": "reports/baselines/pooled_histograms.csv (all 446 hand-labelled chips, 11 events)",
+ "rule": "water if value < threshold; U-Net: water if probability > threshold",
+ "lee_filter": {
+  "size": 7,
+  "enl": 4.4
+ },
+ "otsu": "per date, on the 0.1 dB histogram of Lee-filtered VH inside the study area",
+ "unet": {
+  "unet_final": {
+   "file": "models/unet_resnet34_final/final.pt",
+   "sha256": "11d93e19a6f1ca6f8581421ffbba3b207cc61a1f10b24f021765f032d3da48d8",
+   "probability_threshold": 0.5
+  },
+  "unet_final_no_pakistan": {
+   "file": "models/unet_resnet34_final/final_no_pakistan.pt",
+   "sha256": "3fa4a77cae535165459bca10d6d017c3b5541dad41e710b4b3ee0d34071de110",
+   "probability_threshold": 0.5
+  }
+ },
+ "tiles": {
+  "size": 1024,
+  "margin": 64
+ }
+}

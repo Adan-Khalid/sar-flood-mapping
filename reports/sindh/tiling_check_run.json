@@ -1,0 +1,13 @@
+{
+ "date": "2022-09-11",
+ "method": "terramind_final",
+ "shift_px": 512,
+ "tile": 1024,
+ "margin": 64,
+ "model_file": "models/terramind_v1_base_final/final.pt",
+ "sha256": "6447e50bb32506e34a0228e51173e3309276eea181be0641a266cc2bdf623700",
+ "tiles_predicted": 183,
+ "minutes": 70.5,
+ "threads": 6,
+ "km2_changed_class_frozen_vs_shifted": 463.2
+}

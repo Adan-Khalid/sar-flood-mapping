@@ -1,0 +1,212 @@
+{
+  "folds": {
+    "Bolivia": {
+      "minutes": 11.12,
+      "epochs_run": 44,
+      "best_epoch": 34,
+      "best_valid_iou": 0.7816046331484092,
+      "test_iou": 0.6776,
+      "normaliser": {
+        "mean": [
+          -10.471156,
+          -17.364363
+        ],
+        "std": [
+          4.188629,
+          4.840754
+        ]
+      }
+    },
+    "Ghana": {
+      "minutes": 13.45,
+      "epochs_run": 58,
+      "best_epoch": 48,
+      "best_valid_iou": 0.7955494015561559,
+      "test_iou": 0.6303,
+      "normaliser": {
+        "mean": [
+          -10.524286,
+          -17.44252
+        ],
+        "std": [
+          4.287823,
+          4.953704
+        ]
+      }
+    },
+    "India": {
+      "minutes": 9.03,
+      "epochs_run": 41,
+      "best_epoch": 31,
+      "best_valid_iou": 0.7987076311278252,
+      "test_iou": 0.539,
+      "normaliser": {
+        "mean": [
+          -10.643584,
+          -17.513358
+        ],
+        "std": [
+          4.09611,
+          4.795023
+        ]
+      }
+    },
+    "Mekong": {
+      "minutes": 13.16,
+      "epochs_run": 54,
+      "best_epoch": 44,
+      "best_valid_iou": 0.7689560447253391,
+      "test_iou": 0.8332,
+      "normaliser": {
+        "mean": [
+          -10.410905,
+          -17.279378
+        ],
+        "std": [
+          4.051496,
+          4.632607
+        ]
+      }
+    },
+    "Nigeria": {
+      "minutes": 7.18,
+      "epochs_run": 29,
+      "best_epoch": 19,
+      "best_valid_iou": 0.7703355719687885,
+      "test_iou": 0.7632,
+      "normaliser": {
+        "mean": [
+          -10.406278,
+          -17.29374
+        ],
+        "std": [
+          4.163141,
+          4.799324
+        ]
+      }
+    },
+    "Pakistan": {
+      "minutes": 3.4,
+      "epochs_run": 14,
+      "best_epoch": 4,
+      "best_valid_iou": 0.7718683149068949,
+      "test_iou": 0.2383,
+      "normaliser": {
+        "mean": [
+          -10.451159,
+          -17.256788
+        ],
+        "std": [
+          4.197261,
+          4.837188
+        ]
+      }
+    },
+    "Paraguay": {
+      "minutes": 6.84,
+      "epochs_run": 31,
+      "best_epoch": 21,
+      "best_valid_iou": 0.798361700904326,
+      "test_iou": 0.558,
+      "normaliser": {
+        "mean": [
+          -10.482303,
+          -17.288988
+        ],
+        "std": [
+          4.27141,
+          4.956861
+        ]
+      }
+    },
+    "Somalia": {
+      "minutes": 3.66,
+      "epochs_run": 15,
+      "best_epoch": 5,
+      "best_valid_iou": 0.7621059636985533,
+      "test_iou": 0.2651,
+      "normaliser": {
+        "mean": [
+          -10.345998,
+          -17.242079
+        ],
+        "std": [
+          4.201819,
+          4.856055
+        ]
+      }
+    },
+    "Spain": {
+      "minutes": 4.41,
+      "epochs_run": 18,
+      "best_epoch": 8,
+      "best_valid_iou": 0.7722055474839554,
+      "test_iou": 0.7162,
+      "normaliser": {
+        "mean": [
+          -10.357318,
+          -17.189576
+        ],
+        "std": [
+          4.025035,
+          4.676272
+        ]
+      }
+    },
+    "Sri-Lanka": {
+      "minutes": 8.99,
+      "epochs_run": 38,
+      "best_epoch": 28,
+      "best_valid_iou": 0.7485273522022283,
+      "test_iou": 0.6558,
+      "normaliser": {
+        "mean": [
+          -10.596922,
+          -17.482024
+        ],
+        "std": [
+          4.248323,
+          4.884359
+        ]
+      }
+    },
+    "USA": {
+      "minutes": 11.03,
+      "epochs_run": 50,
+      "best_epoch": 40,
+      "best_valid_iou": 0.7966996845141856,
+      "test_iou": 0.4949,
+      "normaliser": {
+        "mean": [
+          -10.274336,
+          -17.252895
+        ],
+        "std": [
+          4.284493,
+          4.97856
+        ]
+      }
+    }
+  },
+  "config": {
+    "name": "unet_resnet34",
+    "encoder": "resnet34",
+    "encoder_weights": "imagenet",
+    "epochs": 60,
+    "batch_size": 8,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "dice_weight": 1.0,
+    "patience": 10,
+    "seed": 42,
+    "num_workers": 2,
+    "amp": true,
+    "threshold": 0.5
+  },
+  "folds_arg": "all",
+  "max_train_chips": null,
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "python": "3.13.16"
+}

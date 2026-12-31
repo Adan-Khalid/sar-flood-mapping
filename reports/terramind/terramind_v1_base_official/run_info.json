@@ -1,0 +1,85 @@
+{
+  "folds": {
+    "official_test": {
+      "minutes": 8.92,
+      "epochs_run": 18,
+      "best_epoch": 8,
+      "best_valid_iou": 0.6546573328823312,
+      "train_chips": 252,
+      "valid_chips": 89,
+      "normaliser": {
+        "mean": [
+          -12.599,
+          -20.293
+        ],
+        "std": [
+          5.195,
+          5.89
+        ]
+      },
+      "test_iou": 0.655
+    },
+    "official_bolivia": {
+      "minutes": 8.67,
+      "epochs_run": 18,
+      "best_epoch": 8,
+      "best_valid_iou": 0.655186773049177,
+      "train_chips": 252,
+      "valid_chips": 89,
+      "normaliser": {
+        "mean": [
+          -12.599,
+          -20.293
+        ],
+        "std": [
+          5.195,
+          5.89
+        ]
+      },
+      "test_iou": 0.6925
+    }
+  },
+  "config": {
+    "name": "terramind_v1_base",
+    "model": "terramind",
+    "encoder": "resnet34",
+    "encoder_weights": "imagenet",
+    "backbone": "terramind_v1_base",
+    "pretrained": true,
+    "neck_indices": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "decoder_channels": [
+      512,
+      256,
+      128,
+      64
+    ],
+    "head_dropout": 0.1,
+    "normaliser": "terramind",
+    "epochs": 60,
+    "batch_size": 8,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "dice_weight": 1.0,
+    "patience": 10,
+    "seed": 42,
+    "num_workers": 2,
+    "amp": true,
+    "threshold": 0.5,
+    "speckle_filter": null,
+    "lee_size": 7,
+    "lee_enl": 4.4
+  },
+  "folds_arg": "official",
+  "folds_done": 2,
+  "folds_planned": 2,
+  "max_train_chips": null,
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "python": "3.13.16"
+}

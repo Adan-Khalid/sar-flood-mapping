@@ -1,0 +1,51 @@
+Recorded: 2026-11-15 12:01
+OS: Microsoft Windows 11 Pro 10.0.26300
+CPU: Intel(R) Core(TM) i7-10610U CPU @ 1.80GHz
+RAM (GB): 15.7
+
+== Python environment (uv) ==
+uv 0.13.8 (3d97a6aad 2026-11-12 x86_64-pc-windows-msvc)
+Python 3.12.10
+rasterio 1.5.2 (GDAL 3.12.2)
+geopandas 1.2.0
+numpy 2.5.4
+pyproj 3.8.0 (PROJ 9.8.1)
+matplotlib 3.11.2
+
+== QGIS ==
+QGIS 3.44.15-Solothurn 'Solothurn' (44b4ef05178)
+QGIS code revision 44b4ef05178
+Qt version 5.15.13
+Python version 3.12.14
+GDAL/OGR version 3.13.3
+PROJ version 9.8.1
+EPSG Registry database version v12.029 (2025-10-02)
+
+== ESA SNAP ==
+gpt: ~\esa-snap\bin\gpt.exe
+SNAP Release version 14.0.0
+SNAP home: ~\esa-snap\bin\/..
+SNAP debug: null
+SNAP log level: null
+Java home: ~\esa-snap\jre
+Java version: 21.0.6
+Processors: 8
+Max memory: 11.0 GB
+Cache size: 512.0 MB
+Tile parallelism: 8
+Tile size: 512 x 512 pixels
+To configure your gpt memory usage:
+Edit snap/bin/gpt.vmoptions
+To configure your gpt cache size and parallelism:
+Edit .snap/etc/snap.properties or gpt -c ${cachesize-in-GB}G -q ${parallelism} 
+
+Sentinel-1 operators used by the processing graph:
+  Apply-Orbit-File           available
+  Remove-GRD-Border-Noise    available
+  ThermalNoiseRemoval        available
+  Calibration                available
+  Speckle-Filter             available
+  Terrain-Correction         available
+  LinearToFromdB             available
+  Subset                     available
+  SliceAssembly              available

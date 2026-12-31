@@ -1,0 +1,25 @@
+date,reference,pixels,block_px,blocks,comparison,iou_difference,lo,hi,share_of_draws_tuwien_better
+2022-08-30,kurosiwo_in_cems_aoi,full,256,169,tuwien minus vh_tuned_lee,0.01889,0.007467,0.029991,0.9992
+2022-08-30,kurosiwo_in_cems_aoi,full,256,169,tuwien minus unet_final,0.083424,0.071014,0.095539,1.0
+2022-08-30,kurosiwo_in_cems_aoi,full,256,169,tuwien minus terramind_final,0.100798,0.08921,0.111711,1.0
+2022-08-30,kurosiwo_in_cems_aoi,full,512,46,tuwien minus vh_tuned_lee,0.01889,0.000192,0.036132,0.9756
+2022-08-30,kurosiwo_in_cems_aoi,full,512,46,tuwien minus unet_final,0.083424,0.063418,0.101137,1.0
+2022-08-30,kurosiwo_in_cems_aoi,full,512,46,tuwien minus terramind_final,0.100798,0.082992,0.116105,1.0
+2022-08-30,kurosiwo_in_cems_aoi,tuwien_area,256,169,tuwien minus vh_tuned_lee,0.016827,0.00756,0.026092,0.9997
+2022-08-30,kurosiwo_in_cems_aoi,tuwien_area,256,169,tuwien minus unet_final,0.075558,0.064488,0.086617,1.0
+2022-08-30,kurosiwo_in_cems_aoi,tuwien_area,256,169,tuwien minus terramind_final,0.090991,0.080736,0.100916,1.0
+2022-08-30,kurosiwo_in_cems_aoi,tuwien_area,512,46,tuwien minus vh_tuned_lee,0.016827,0.001724,0.031337,0.9848
+2022-08-30,kurosiwo_in_cems_aoi,tuwien_area,512,46,tuwien minus unet_final,0.075558,0.057704,0.091953,1.0
+2022-08-30,kurosiwo_in_cems_aoi,tuwien_area,512,46,tuwien minus terramind_final,0.090991,0.075509,0.105395,1.0
+2022-09-11,kurosiwo_in_cems_aoi,full,256,169,tuwien minus vh_tuned_lee,0.100071,0.083999,0.116203,1.0
+2022-09-11,kurosiwo_in_cems_aoi,full,256,169,tuwien minus unet_final,0.146911,0.12787,0.165538,1.0
+2022-09-11,kurosiwo_in_cems_aoi,full,256,169,tuwien minus terramind_final,0.134434,0.117689,0.152319,1.0
+2022-09-11,kurosiwo_in_cems_aoi,full,512,46,tuwien minus vh_tuned_lee,0.100071,0.078907,0.122717,1.0
+2022-09-11,kurosiwo_in_cems_aoi,full,512,46,tuwien minus unet_final,0.146911,0.121719,0.173097,1.0
+2022-09-11,kurosiwo_in_cems_aoi,full,512,46,tuwien minus terramind_final,0.134434,0.114414,0.157467,1.0
+2022-09-11,kurosiwo_in_cems_aoi,tuwien_area,256,169,tuwien minus vh_tuned_lee,0.125688,0.111092,0.142487,1.0
+2022-09-11,kurosiwo_in_cems_aoi,tuwien_area,256,169,tuwien minus unet_final,0.168541,0.148901,0.189862,1.0
+2022-09-11,kurosiwo_in_cems_aoi,tuwien_area,256,169,tuwien minus terramind_final,0.160739,0.141465,0.182192,1.0
+2022-09-11,kurosiwo_in_cems_aoi,tuwien_area,512,46,tuwien minus vh_tuned_lee,0.125688,0.105502,0.151249,1.0
+2022-09-11,kurosiwo_in_cems_aoi,tuwien_area,512,46,tuwien minus unet_final,0.168541,0.140435,0.200913,1.0
+2022-09-11,kurosiwo_in_cems_aoi,tuwien_area,512,46,tuwien minus terramind_final,0.160739,0.135444,0.193739,1.0

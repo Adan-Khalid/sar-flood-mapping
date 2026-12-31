@@ -1,0 +1,4 @@
+pixel_set,pixels,median_abs_db,p99_abs_db,max_abs_db,mean_db,share_within_0p01_db
+full window (pass mark),4169764,0.0,0.0,0.0,0.0,1.0
+all valid,4194304,0.0,0.0,0.0,0.0,1.0
+control: SNAP output vs unfiltered input,4169764,0.920138,66.977916,82.413261,2.865009,0.006293

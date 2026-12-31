@@ -1,0 +1,3 @@
+pixels,tuwien_csi,published_csi,difference_points,within_5_points,precision,recall,aoi_km2,not_analysed_km2,permanent_km2,scored_full_km2,scored_tuwien_area_km2,cems_flood_km2
+full,0.70594,0.802,-9.606044,False,0.910382,0.758661,963.509127,1.715967,124.358808,779.078318,644.272156,438.10868
+tuwien_area,0.776125,0.802,-2.587471,True,0.910382,0.840328,963.509127,1.715967,124.358808,779.078318,644.272156,438.10868

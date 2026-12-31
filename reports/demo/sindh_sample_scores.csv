@@ -1,0 +1,4 @@
+method,iou,precision,recall,same_as_full_run
+Radar threshold (Lee filter),0.6943,0.7961,0.8445,0.999773
+U-Net,0.7135,0.7614,0.9191,1.0
+TerraMind,0.7094,0.7462,0.9351,1.0

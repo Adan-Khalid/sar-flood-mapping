@@ -1,0 +1,4 @@
+zone,raster_km2,geodesic_km2,equal_area_km2,raster_vs_equal_area_pct,geodesic_vs_equal_area_pct,passed
+Dadu,6309.0634,6308.2433,6308.2217,0.0133,0.0003,True
+Qambar Shahdadkot,7309.7453,7309.7374,7309.7373,0.0001,0.0,True
+Study area,13618.8087,13617.9807,13617.959,0.0062,0.0002,True

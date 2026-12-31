@@ -1,0 +1,3 @@
+method,chips,official_runs,iou_official_training,iou_official_min,iou_official_max,iou_event_held_out,difference,difference_min
+unet_resnet34 (VV + VH),90,3,0.6739,0.6692,0.6796,0.6495,0.0244,0.0197
+tuned threshold (VH),90,1,0.5343,0.5343,0.5343,0.5289,0.0054,0.0054

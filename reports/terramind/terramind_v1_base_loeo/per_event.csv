@@ -1,0 +1,12 @@
+method,band,scope,chips,iou,f1,precision,recall,accuracy,label_water_km2,pred_water_km2,area_error_km2,area_error_pct
+terramind_v1_base,vv+vh,Bolivia,15,0.6606,0.7956,0.7126,0.9006,0.926,43.558,55.041,11.483,26.4
+terramind_v1_base,vv+vh,Ghana,53,0.5746,0.7299,0.7137,0.7468,0.9652,56.602,59.19,2.588,4.6
+terramind_v1_base,vv+vh,India,68,0.4927,0.6602,0.8123,0.5561,0.9292,164.865,112.768,-52.097,-31.6
+terramind_v1_base,vv+vh,Mekong,30,0.78,0.8764,0.8003,0.9684,0.9341,166.933,202.01,35.077,21.0
+terramind_v1_base,vv+vh,Nigeria,18,0.7574,0.862,0.8969,0.8296,0.9374,92.99,86.017,-6.973,-7.5
+terramind_v1_base,vv+vh,Pakistan,28,0.3559,0.5249,0.4374,0.6562,0.9109,34.338,51.516,17.178,50.0
+terramind_v1_base,vv+vh,Paraguay,67,0.4662,0.6359,0.4963,0.8846,0.9178,122.196,217.88,95.684,78.3
+terramind_v1_base,vv+vh,Somalia,26,0.3945,0.5658,0.6434,0.5049,0.9495,34.675,27.206,-7.469,-21.5
+terramind_v1_base,vv+vh,Spain,30,0.6827,0.8114,0.7652,0.8636,0.9472,79.819,90.088,10.268,12.9
+terramind_v1_base,vv+vh,Sri-Lanka,42,0.6269,0.7707,0.7189,0.8304,0.9417,115.884,133.811,17.927,15.5
+terramind_v1_base,vv+vh,USA,69,0.4578,0.6281,0.6499,0.6077,0.9672,62.471,58.535,-3.936,-6.3

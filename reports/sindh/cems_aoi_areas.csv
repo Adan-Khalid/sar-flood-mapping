@@ -1,0 +1,12 @@
+date,map,km2
+both,cems_vs_kurosiwo_iou,0.386386
+2022-08-30,cems_flood,438.10868
+unknown,kurosiwo_flood,181.420041
+2022-08-30,tuwien,365.094832
+2022-08-30,vh_tuned_lee,389.830965
+2022-08-30,unet_final,499.133088
+2022-08-30,terramind_final,523.347195
+2022-09-11,tuwien,184.463948
+2022-09-11,vh_tuned_lee,225.182008
+2022-09-11,unet_final,291.260815
+2022-09-11,terramind_final,243.35011

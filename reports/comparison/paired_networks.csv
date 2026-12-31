@@ -1,0 +1,2 @@
+method,reference,events_better,events_worse,mean_iou_difference,ci95_low,ci95_high,pooled_iou_difference
+terramind_v1_base/vv+vh,unet_resnet34/vv+vh,2,9,-0.0111,-0.0467,0.0325,-0.0251

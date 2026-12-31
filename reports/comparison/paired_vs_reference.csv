@@ -1,0 +1,5 @@
+method,reference,events_better,events_worse,mean_iou_difference,ci95_low,ci95_high
+otsu_event/vh,tuned/vh_lee,4,7,-0.0776,-0.1496,-0.0167
+tuned/vh,tuned/vh_lee,1,10,-0.0413,-0.0655,-0.0192
+terramind_v1_base/vv+vh,tuned/vh_lee,8,3,0.0627,0.0046,0.1274
+unet_resnet34/vv+vh,tuned/vh_lee,9,2,0.0738,0.0328,0.1237

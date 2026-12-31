@@ -1,0 +1,19 @@
+{
+ "terramind": {
+  "terramind_final": {
+   "file": "models/terramind_v1_base_final/final.pt",
+   "sha256": "6447e50bb32506e34a0228e51173e3309276eea181be0641a266cc2bdf623700",
+   "probability_threshold": 0.5
+  },
+  "terramind_final_no_pakistan": {
+   "file": "models/terramind_v1_base_final/final_no_pakistan.pt",
+   "sha256": "213f0c12889e159a798f7bc1a481a3a629b7f8ac19d11e39cdb442bae163825e",
+   "probability_threshold": 0.5
+  }
+ },
+ "tiles": {
+  "size": 1024,
+  "margin": 64
+ },
+ "rule": "water if probability > threshold"
+}

@@ -1,0 +1,5 @@
+case,date,what,row,col,centre_lon,centre_lat,error_km2,window_km2,error_dark_on_26may_share
+A,2022-05-26,Dry ground called water before the monsoon (26 May),13312,3072,67.4689,26.7012,23.25,23.33,0.925
+B,2022-09-11,Flood TerraMind misses but the U-Net finds (11 Sep),9216,8192,67.9289,27.0692,5.12,23.25,0.427
+C,2022-09-11,Water every method misses (11 Sep),2560,4608,67.6069,27.6671,11.3,23.13,0.868
+D,2022-09-11,Dry ground every method calls water (11 Sep),14848,4096,67.5609,26.5632,11.29,23.35,0.965

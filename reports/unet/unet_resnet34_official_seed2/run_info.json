@@ -1,0 +1,66 @@
+{
+  "folds": {
+    "official_test": {
+      "minutes": 9.88,
+      "epochs_run": 53,
+      "best_epoch": 43,
+      "best_valid_iou": 0.672103913831913,
+      "train_chips": 252,
+      "valid_chips": 89,
+      "normaliser": {
+        "mean": [
+          -10.448884,
+          -17.31553
+        ],
+        "std": [
+          4.059875,
+          4.784788
+        ]
+      },
+      "test_iou": 0.6796
+    },
+    "official_bolivia": {
+      "minutes": 9.94,
+      "epochs_run": 53,
+      "best_epoch": 43,
+      "best_valid_iou": 0.672103913831913,
+      "train_chips": 252,
+      "valid_chips": 89,
+      "normaliser": {
+        "mean": [
+          -10.448884,
+          -17.31553
+        ],
+        "std": [
+          4.059875,
+          4.784788
+        ]
+      },
+      "test_iou": 0.6921
+    }
+  },
+  "config": {
+    "name": "unet_resnet34",
+    "encoder": "resnet34",
+    "encoder_weights": "imagenet",
+    "epochs": 60,
+    "batch_size": 8,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "dice_weight": 1.0,
+    "patience": 10,
+    "seed": 2,
+    "num_workers": 2,
+    "amp": true,
+    "threshold": 0.5,
+    "speckle_filter": null,
+    "lee_size": 7,
+    "lee_enl": 4.4
+  },
+  "folds_arg": "official",
+  "max_train_chips": null,
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "python": "3.13.16"
+}

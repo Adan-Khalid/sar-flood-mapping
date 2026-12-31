@@ -1,0 +1,3 @@
+method,label,events,mean_iou,mean_iou_lee,mean_change,ci95_low,ci95_high,events_better,events_worse,pooled_iou,pooled_iou_lee,mean_precision,mean_precision_lee,mean_recall,mean_recall_lee,mean_abs_area_error_pct,mean_abs_area_error_pct_lee
+threshold,Threshold tuned on the other 10 events (VH),11,0.4641,0.5054,0.0413,0.0192,0.0655,10,1,0.4838,0.5286,0.6675,0.7225,0.6069,0.6213,42.6,35.1
+unet,"U-Net, ResNet-34 encoder (VV + VH)",11,0.5792,0.5736,-0.0056,-0.027,0.0131,6,5,0.6057,0.6021,0.7334,0.7641,0.7153,0.684,21.8,20.3

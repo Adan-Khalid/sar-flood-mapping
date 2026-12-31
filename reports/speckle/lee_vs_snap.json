@@ -1,0 +1,20 @@
+{
+ "scene": "data/interim/sentinel1/2022-08-30_sigma0_db.tif",
+ "band": "Sigma0_VH_db",
+ "window_row_col": [
+  7214,
+  6657
+ ],
+ "size_px": 2048,
+ "filter": "Lee",
+ "window": 7,
+ "enl": 4.4,
+ "snap_estimate_enl": false,
+ "pass_mark": {
+  "median_abs_db_below": 0.01,
+  "p99_abs_db_below": 0.1
+ },
+ "passed": true,
+ "gpt": "SNAP Release version 14.0.0",
+ "valid_share": 1.0
+}

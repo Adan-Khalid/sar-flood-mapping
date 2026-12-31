@@ -1,0 +1,4 @@
+run,seed,iou_official_test,iou_official_bolivia,iou_event_held_out,difference
+unet_resnet34_official,42,0.6728,0.7069,0.6495,0.0232
+unet_resnet34_official_seed1,1,0.6692,0.6873,0.6495,0.0197
+unet_resnet34_official_seed2,2,0.6796,0.6921,0.6495,0.0301

@@ -1,0 +1,256 @@
+{
+  "folds": {
+    "Bolivia": {
+      "minutes": 19.02,
+      "epochs_run": 32,
+      "best_epoch": 22,
+      "best_valid_iou": 0.7473220954709038,
+      "train_chips": 368,
+      "valid_chips": 63,
+      "normaliser": {
+        "mean": [
+          -12.599,
+          -20.293
+        ],
+        "std": [
+          5.195,
+          5.89
+        ]
+      },
+      "test_iou": 0.6606
+    },
+    "Ghana": {
+      "minutes": 16.14,
+      "epochs_run": 30,
+      "best_epoch": 20,
+      "best_valid_iou": 0.7723114764553007,
+      "train_chips": 336,
+      "valid_chips": 57,
+      "normaliser": {
+        "mean": [
+          -12.599,
+          -20.293
+        ],
+        "std": [
+          5.195,
+          5.89
+        ]
+      },
+      "test_iou": 0.5746
+    },
+    "India": {
+      "minutes": 11.84,
+      "epochs_run": 23,
+      "best_epoch": 13,
+      "best_valid_iou": 0.7746629967051132,
+      "train_chips": 323,
+      "valid_chips": 55,
+      "normaliser": {
+        "mean": [
+          -12.599,
+          -20.293
+        ],
+        "std": [
+          5.195,
+          5.89
+        ]
+      },
+      "test_iou": 0.4927
+    },
+    "Mekong": {
+      "minutes": 10.19,
+      "epochs_run": 18,
+      "best_epoch": 8,
+      "best_valid_iou": 0.7361009295290996,
+      "train_chips": 355,
+      "valid_chips": 61,
+      "normaliser": {
+        "mean": [
+          -12.599,
+          -20.293
+        ],
+        "std": [
+          5.195,
+          5.89
+        ]
+      },
+      "test_iou": 0.78
+    },
+    "Nigeria": {
+      "minutes": 9.29,
+      "epochs_run": 16,
+      "best_epoch": 6,
+      "best_valid_iou": 0.746498548767055,
+      "train_chips": 366,
+      "valid_chips": 62,
+      "normaliser": {
+        "mean": [
+          -12.599,
+          -20.293
+        ],
+        "std": [
+          5.195,
+          5.89
+        ]
+      },
+      "test_iou": 0.7574
+    },
+    "Pakistan": {
+      "minutes": 18.68,
+      "epochs_run": 33,
+      "best_epoch": 23,
+      "best_valid_iou": 0.7791648168093571,
+      "train_chips": 357,
+      "valid_chips": 61,
+      "normaliser": {
+        "mean": [
+          -12.599,
+          -20.293
+        ],
+        "std": [
+          5.195,
+          5.89
+        ]
+      },
+      "test_iou": 0.3559
+    },
+    "Paraguay": {
+      "minutes": 21.11,
+      "epochs_run": 41,
+      "best_epoch": 31,
+      "best_valid_iou": 0.8056052200152062,
+      "train_chips": 324,
+      "valid_chips": 55,
+      "normaliser": {
+        "mean": [
+          -12.599,
+          -20.293
+        ],
+        "std": [
+          5.195,
+          5.89
+        ]
+      },
+      "test_iou": 0.4662
+    },
+    "Somalia": {
+      "minutes": 24.88,
+      "epochs_run": 44,
+      "best_epoch": 34,
+      "best_valid_iou": 0.7756649688737974,
+      "train_chips": 359,
+      "valid_chips": 61,
+      "normaliser": {
+        "mean": [
+          -12.599,
+          -20.293
+        ],
+        "std": [
+          5.195,
+          5.89
+        ]
+      },
+      "test_iou": 0.3945
+    },
+    "Spain": {
+      "minutes": 11.33,
+      "epochs_run": 20,
+      "best_epoch": 10,
+      "best_valid_iou": 0.7613831715512899,
+      "train_chips": 355,
+      "valid_chips": 61,
+      "normaliser": {
+        "mean": [
+          -12.599,
+          -20.293
+        ],
+        "std": [
+          5.195,
+          5.89
+        ]
+      },
+      "test_iou": 0.6827
+    },
+    "Sri-Lanka": {
+      "minutes": 17.67,
+      "epochs_run": 32,
+      "best_epoch": 22,
+      "best_valid_iou": 0.729747100036217,
+      "train_chips": 345,
+      "valid_chips": 59,
+      "normaliser": {
+        "mean": [
+          -12.599,
+          -20.293
+        ],
+        "std": [
+          5.195,
+          5.89
+        ]
+      },
+      "test_iou": 0.6269
+    },
+    "USA": {
+      "minutes": 6.21,
+      "epochs_run": 12,
+      "best_epoch": 2,
+      "best_valid_iou": 0.751821157142162,
+      "train_chips": 322,
+      "valid_chips": 55,
+      "normaliser": {
+        "mean": [
+          -12.599,
+          -20.293
+        ],
+        "std": [
+          5.195,
+          5.89
+        ]
+      },
+      "test_iou": 0.4578
+    }
+  },
+  "config": {
+    "name": "terramind_v1_base",
+    "model": "terramind",
+    "encoder": "resnet34",
+    "encoder_weights": "imagenet",
+    "backbone": "terramind_v1_base",
+    "pretrained": true,
+    "neck_indices": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "decoder_channels": [
+      512,
+      256,
+      128,
+      64
+    ],
+    "head_dropout": 0.1,
+    "normaliser": "terramind",
+    "epochs": 60,
+    "batch_size": 8,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "dice_weight": 1.0,
+    "patience": 10,
+    "seed": 42,
+    "num_workers": 2,
+    "amp": true,
+    "threshold": 0.5,
+    "speckle_filter": null,
+    "lee_size": 7,
+    "lee_enl": 4.4
+  },
+  "folds_arg": "all",
+  "folds_done": 11,
+  "folds_planned": 11,
+  "max_train_chips": null,
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "python": "3.13.16"
+}

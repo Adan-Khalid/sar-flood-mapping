@@ -1,0 +1,8 @@
+file,bytes,sha256,url
+basemap/geoBoundaries-PAK-ADM1.geojson,185943,34c973399b464f8b43a6cfbc9255ff6d19d911477f1549d0ff0f1dcaaf63c37b,https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PAK/ADM1/geoBoundaries-PAK-ADM1.geojson
+basemap/geoBoundaries-PAK-ADM2.geojson,1082661,108eeaa75a6de678f022e0b6d8fd8ab4c93e4b4d1a9c6a28995afe7c0731182c,https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PAK/ADM2/geoBoundaries-PAK-ADM2.geojson
+basemap/ne_10m_rivers_lake_centerlines.zip,2079507,ded71b01870855ccfe19b51f2ec14c9bb48fae23c0e9f3c11974d426433b5c38,https://naciscdn.org/naturalearth/10m/physical/ne_10m_rivers_lake_centerlines.zip
+kurosiwo/aoi/aoi.shp,236,df8575219fdb9ef28e24f055fcc6763d02af86dc28fe44f3868fbc846187a2d3,https://raw.githubusercontent.com/Orion-AI-Lab/KuroSiwo-annotations/b930dd278dfec69986f4e33c742958c1199ec86c/polygons/EMSR1111009_Pakistan/aoi/01/r1_v1/aoi/aoi.shp
+kurosiwo/aoi/aoi.shx,108,e8aee11213fccfa84ca2e68168fbda2633766a249ef3951de504069c8ad16dcd,https://raw.githubusercontent.com/Orion-AI-Lab/KuroSiwo-annotations/b930dd278dfec69986f4e33c742958c1199ec86c/polygons/EMSR1111009_Pakistan/aoi/01/r1_v1/aoi/aoi.shx
+kurosiwo/aoi/aoi.dbf,595,99cc90df990ed0203b48a9e85faf5f920b4e46b6dba4ac4d1c0eff68332f9228,https://raw.githubusercontent.com/Orion-AI-Lab/KuroSiwo-annotations/b930dd278dfec69986f4e33c742958c1199ec86c/polygons/EMSR1111009_Pakistan/aoi/01/r1_v1/aoi/aoi.dbf
+kurosiwo/aoi/aoi.prj,425,f2e7fb14d55bdd8d6a3bc2c272a48729d8f9d0ad72936e20eae6a9a81c2fccd0,https://raw.githubusercontent.com/Orion-AI-Lab/KuroSiwo-annotations/b930dd278dfec69986f4e33c742958c1199ec86c/polygons/EMSR1111009_Pakistan/aoi/01/r1_v1/aoi/aoi.prj

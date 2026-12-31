@@ -1,0 +1,10 @@
+{
+ "date": "2022-08-30",
+ "input": "data/interim/sentinel1/2022-08-30_sigma0_db.tif",
+ "otsu_threshold_db": -25.4,
+ "tiles_with_study_area": 180,
+ "tiles_total": 272,
+ "minutes": 23.0,
+ "torch_threads": 6,
+ "device": "cpu"
+}

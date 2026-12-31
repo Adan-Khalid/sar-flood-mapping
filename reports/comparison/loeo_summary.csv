@@ -1,0 +1,6 @@
+method,label,mean_iou,median_iou,worst_iou,worst_event,best_iou,pooled_iou,mean_f1,mean_abs_area_error_pct
+unet_resnet34/vv+vh,"U-Net, ResNet-34 encoder (VV + VH)",0.5792,0.6303,0.2383,Pakistan,0.8332,0.6057,0.715,21.8
+terramind_v1_base/vv+vh,"TerraMind 1.0 base, fine-tuned (VV + VH)",0.5681,0.5746,0.3559,Pakistan,0.78,0.5806,0.7146,25.1
+tuned/vh_lee,"Same, after a 7 x 7 Lee filter",0.5054,0.5244,0.1496,Somalia,0.7703,0.5286,0.6492,35.1
+tuned/vh,Threshold tuned on the other 10 events (VH),0.4641,0.4885,0.1396,Somalia,0.7621,0.4838,0.6133,42.6
+otsu_event/vh,Otsu on the whole event (VH),0.4278,0.431,0.1212,Somalia,0.7709,0.3714,0.5683,135.8

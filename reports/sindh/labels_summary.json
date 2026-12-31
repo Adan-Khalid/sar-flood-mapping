@@ -1,0 +1,25 @@
+{
+ "made_by": "scripts/score_sindh.py",
+ "label_raster": "data/processed/sindh/kurosiwo_labels.tif",
+ "rule": "pixel centre inside a polygon; permanent water wins where both layers overlap",
+ "polygons": {
+  "event": {
+   "source_crs": "EPSG:3857",
+   "count": 47677
+  },
+  "hydro": {
+   "source_crs": "EPSG:3857",
+   "count": 16768
+  },
+  "aoi": {
+   "source_crs": "EPSG:3857",
+   "count": 1
+  }
+ },
+ "study_area_km2": {
+  "flood": 3619.5,
+  "permanent": 1016.2,
+  "overlap": 0.0,
+  "outside_outline_area": 0.0
+ }
+}

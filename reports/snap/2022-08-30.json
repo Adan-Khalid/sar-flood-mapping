@@ -1,0 +1,53 @@
+{
+ "date": "2022-08-30",
+ "scene": "S1A_IW_GRDH_1SDV_20220830T012551_20220830T012616_044775_0558C6_E8B2",
+ "graph": "snap/s1_grd_to_db.xml",
+ "study_area_box_lon_lat": [
+  67.17,
+  26.44,
+  68.55,
+  27.92
+ ],
+ "gpt_minutes": 39.9,
+ "output": "data/interim/sentinel1/2022-08-30_sigma0_db.tif",
+ "output_bytes": 2210463444,
+ "width": 15363,
+ "height": 16476,
+ "bands": 2,
+ "dtype": "float32",
+ "crs": "EPSG:4326",
+ "pixel_deg": [
+  8.983152841195215e-05,
+  8.983152841195215e-05
+ ],
+ "origin_lon_lat": [
+  67.16995331829,
+  27.920043272312583
+ ],
+ "bounds": [
+  67.169953,
+  26.439979,
+  68.550035,
+  27.920043
+ ],
+ "nodata": 0.0,
+ "grid_aligned": true,
+ "band_stats": {
+  "Sigma0_VH_db": {
+   "valid_fraction": 0.9821,
+   "p1_db": -105.41,
+   "p5_db": -42.88,
+   "p50_db": -20.78,
+   "p95_db": -12.44,
+   "p99_db": -9.92
+  },
+  "Sigma0_VV_db": {
+   "valid_fraction": 0.9821,
+   "p1_db": -32.66,
+   "p5_db": -26.14,
+   "p50_db": -12.44,
+   "p95_db": -4.81,
+   "p99_db": -1.08
+  }
+ }
+}

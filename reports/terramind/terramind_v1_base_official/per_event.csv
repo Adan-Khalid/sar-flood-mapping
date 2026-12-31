@@ -1,0 +1,3 @@
+method,band,scope,chips,iou,f1,precision,recall,accuracy,label_water_km2,pred_water_km2,area_error_km2,area_error_pct
+terramind_v1_base,vv+vh,official_test,90,0.655,0.7915,0.7861,0.797,0.9483,227.132,230.354,3.222,1.4
+terramind_v1_base,vv+vh,official_bolivia,15,0.6925,0.8183,0.7449,0.9077,0.9355,43.558,53.093,9.535,21.9

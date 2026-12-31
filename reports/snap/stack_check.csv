@@ -1,0 +1,4 @@
+date,same_crs,same_transform,same_width,same_height,study_area_with_data,vh_p1_db,vh_p5_db,vh_p50_db,vh_p95_db,vh_p99_db,vh_below_minus50db_share,vv_p1_db,vv_p5_db,vv_p50_db,vv_p95_db,vv_p99_db,vv_below_minus50db_share
+2022-05-26,True,True,True,True,0.998,-69.7,-34.02,-21.03,-12.89,-9.65,0.0128,-24.0,-19.76,-12.14,-5.55,-1.77,0.0
+2022-08-30,True,True,True,True,0.9982,-105.43,-48.96,-22.91,-13.54,-11.05,0.0482,-34.83,-27.47,-14.04,-5.49,-2.07,0.0021
+2022-09-11,True,True,True,True,0.9983,-105.4,-45.22,-21.35,-13.07,-10.71,0.0407,-37.66,-28.94,-12.74,-5.35,-2.48,0.0031
