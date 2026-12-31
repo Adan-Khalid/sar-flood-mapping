@@ -1,0 +1,78 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the datasets listed in docs/DATA_CARD.md."
+title: "Mapping the 2022 Sindh flood from Sentinel-1 radar"
+type: software
+authors:
+  - family-names: Khalid
+    given-names: Adan
+    affiliation: "NUST College of Electrical and Mechanical Engineering"
+version: 1.0.0
+date-released: 2026-12-29
+repository-code: "https://github.com/Adan-Khalid/sar-flood-mapping"
+license: MIT
+keywords:
+  - radar
+  - SAR
+  - Sentinel-1
+  - flood mapping
+  - semantic segmentation
+  - remote sensing
+references:
+  - type: conference-paper
+    title: "Sen1Floods11: a georeferenced dataset to train and test deep learning flood algorithms for Sentinel-1"
+    authors:
+      - family-names: Bonafilia
+        given-names: D.
+      - family-names: Tellman
+        given-names: B.
+      - family-names: Anderson
+        given-names: T.
+      - family-names: Issenberg
+        given-names: E.
+    collection-title: "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops"
+    year: 2020
+    doi: 10.1109/CVPRW50498.2020.00113
+  - type: conference-paper
+    title: "Kuro Siwo: 33 billion m2 under the water. A global multi-temporal satellite dataset for rapid flood mapping"
+    authors:
+      - family-names: Bountos
+        given-names: N. I.
+      - family-names: Sdraka
+        given-names: M.
+      - family-names: Zavras
+        given-names: A.
+      - name: "et al."
+    collection-title: "Advances in Neural Information Processing Systems 37, Datasets and Benchmarks Track"
+    year: 2024
+    url: "https://arxiv.org/abs/2311.12056"
+  - type: conference-paper
+    title: "TerraMind: large-scale generative multimodality for Earth observation"
+    authors:
+      - family-names: Jakubik
+        given-names: J.
+      - name: "et al."
+    collection-title: "IEEE/CVF International Conference on Computer Vision"
+    year: 2025
+    url: "https://arxiv.org/abs/2504.11171"
+  - type: article
+    title: "Sentinel-1-based analysis of the severe flood over Pakistan 2022"
+    authors:
+      - family-names: Roth
+        given-names: F.
+      - family-names: Bauer-Marschallinger
+        given-names: B.
+      - family-names: Tupas
+        given-names: M. E.
+      - family-names: Reimer
+        given-names: C.
+      - family-names: Salamon
+        given-names: P.
+      - family-names: Wagner
+        given-names: W.
+    journal: "Natural Hazards and Earth System Sciences"
+    volume: 23
+    issue: 10
+    start: 3305
+    end: 3317
+    year: 2023
+    doi: 10.5194/nhess-23-3305-2023
