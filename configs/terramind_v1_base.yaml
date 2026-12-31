@@ -1,0 +1,25 @@
+# TerraMind 1.0 base (pretrained, Apache-2.0) on Sentinel-1 GRD only, with a U-Net decoder.
+# Model and optimiser follow the published Sen1Floods11 recipe of the TerraMind repository
+# (configs/terramind_v1_base_sen1floods11.yaml): layers 2, 5, 8 and 11, decoder channels
+# 512-256-128-64, head dropout 0.1, AdamW with learning rate 2e-5 and PyTorch's default weight
+# decay (0.01), mixed precision, batch 8, TerraMind's own standardisation. Everything else is
+# the same as configs/unet_resnet34.yaml: chips, folds, augmentation, loss (BCE + Dice on
+# valid pixels), cosine schedule, epochs, early stopping on validation IoU, threshold 0.5.
+name: terramind_v1_base
+model: terramind
+backbone: terramind_v1_base
+pretrained: true
+neck_indices: [2, 5, 8, 11]
+decoder_channels: [512, 256, 128, 64]
+head_dropout: 0.1
+normaliser: terramind
+epochs: 60
+batch_size: 8
+lr: 0.00002
+weight_decay: 0.01
+dice_weight: 1.0
+patience: 10
+seed: 42
+num_workers: 2
+amp: true
+threshold: 0.5

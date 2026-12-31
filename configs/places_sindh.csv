@@ -1,0 +1,13 @@
+# Town locations from OpenStreetMap Nominatim, 2026-11-15. © OpenStreetMap contributors, ODbL. Made by scripts/geocode_places.py
+name,lat,lon,osm_type,osm_id,osm_class
+Larkana,27.55648,68.21015,node,1934239893,place/city
+Dadu,26.72748,67.7805,node,1970511970,place/city
+Johi,26.69107,67.61142,node,930301706,place/town
+Khairpur Nathan Shah,27.09084,67.73479,node,1932752691,place/town
+Sehwan,26.4256,67.86256,way,76449423,place/city
+Jacobabad,28.28131,68.43644,node,2940910421,place/city
+Shikarpur,27.95566,68.64087,node,2940910418,place/city
+Sukkur,27.69619,68.85888,node,89313928,place/city
+Hyderabad,25.40754,68.36135,relation,14480894,place/city
+Karachi,24.85468,67.02071,relation,6080948,boundary/administrative
+Manchar Lake,26.42609,67.64607,relation,12748561,water/lake
