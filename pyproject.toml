@@ -1,0 +1,55 @@
+[project]
+name = "sarflood"
+version = "1.0.0"
+description = "Mapping the 2022 Sindh flood from Sentinel-1 radar: a radar threshold, a U-Net and TerraMind, scored on held-out floods and against expert outlines."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Adan Khalid" }]
+requires-python = ">=3.12"
+dependencies = [
+    "geopandas>=1.2.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.4",
+    "pandas>=3.1.1",
+    "pyproj>=3.8.0",
+    "pyyaml>=6.0.3",
+    "rasterio>=1.5.2",
+    "scipy>=1.18.1",
+    "segmentation-models-pytorch>=0.6.0",
+    "shapely>=2.2.0",
+    "torch>=2.4",
+    "tqdm>=4.70.1",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3", "ruff>=0.6"]
+terramind = [
+    "terratorch==1.2.14",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sarflood"]
+
+# CPU-only PyTorch for the laptop and CI. Kaggle and Colab bring their own GPU build.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "NPY"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
