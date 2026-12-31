@@ -1,0 +1,28 @@
+{
+ "made_by": "scripts/make_sample.py",
+ "date": "2022-09-11",
+ "rule": "block of 1024 x 1024 pixels inside the study area with at least 10% outlined water whose IoU is closest to the study area's",
+ "row_off": 3072,
+ "col_off": 5120,
+ "bounds_lon_lat": [
+  67.62989,
+  27.55209,
+  67.72188,
+  27.64408
+ ],
+ "outlined_water_share": 0.7177,
+ "all_water_iou": {
+  "vh_tuned_lee": {
+   "sample": 0.6943,
+   "study_area": 0.6691
+  },
+  "unet_final": {
+   "sample": 0.7135,
+   "study_area": 0.699
+  },
+  "terramind_final": {
+   "sample": 0.7094,
+   "study_area": 0.708
+  }
+ }
+}
